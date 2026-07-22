@@ -1,0 +1,6 @@
+@SwiftPay.LedgerService_HostAddress = http://localhost:5283
+
+GET {{SwiftPay.LedgerService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+@SwiftPay.AnalyticsWorker_HostAddress = http://localhost:5178
+
+GET {{SwiftPay.AnalyticsWorker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+@SwiftPay.TransactionGateway_HostAddress = http://localhost:5274
+
+GET {{SwiftPay.TransactionGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

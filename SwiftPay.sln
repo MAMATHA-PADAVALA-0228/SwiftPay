@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37502.11
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SwiftPay.TransactionGateway", "SwiftPay.TransactionGateway\SwiftPay.TransactionGateway.csproj", "{3AA52FD7-C91E-221C-E120-9BA074CC2AB1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SwiftPay.LedgerService", "SwiftPay.LedgerService\SwiftPay.LedgerService.csproj", "{1B4CD272-FC5B-BDBD-7AF8-89E3CCBC069C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SwiftPay.AnalyticsWorker", "SwiftPay.AnalyticsWorker\SwiftPay.AnalyticsWorker.csproj", "{89346276-FB81-EE0C-7EAE-44A6603645C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SwiftPay.Shared", "SwiftPay.Shared\SwiftPay.Shared.csproj", "{66363AAA-390E-9DBD-4436-BFBEF57D3B33}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3AA52FD7-C91E-221C-E120-9BA074CC2AB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AA52FD7-C91E-221C-E120-9BA074CC2AB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AA52FD7-C91E-221C-E120-9BA074CC2AB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AA52FD7-C91E-221C-E120-9BA074CC2AB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B4CD272-FC5B-BDBD-7AF8-89E3CCBC069C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B4CD272-FC5B-BDBD-7AF8-89E3CCBC069C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B4CD272-FC5B-BDBD-7AF8-89E3CCBC069C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B4CD272-FC5B-BDBD-7AF8-89E3CCBC069C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89346276-FB81-EE0C-7EAE-44A6603645C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89346276-FB81-EE0C-7EAE-44A6603645C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89346276-FB81-EE0C-7EAE-44A6603645C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89346276-FB81-EE0C-7EAE-44A6603645C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66363AAA-390E-9DBD-4436-BFBEF57D3B33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66363AAA-390E-9DBD-4436-BFBEF57D3B33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66363AAA-390E-9DBD-4436-BFBEF57D3B33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66363AAA-390E-9DBD-4436-BFBEF57D3B33}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E2CE616C-6192-47FA-BA93-61B3EDCA234E}
+	EndGlobalSection
+EndGlobal
