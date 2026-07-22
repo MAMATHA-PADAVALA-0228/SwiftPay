@@ -52,7 +52,7 @@ CodeCoverage/
 [Bb]uild[Ll]og.*
 
 #Vs
-.vs
+.vs/
 
 # NUnit
 *.VisualState.xml
